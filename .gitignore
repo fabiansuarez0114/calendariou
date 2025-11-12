@@ -1,0 +1,8 @@
+node_modules
+.next/
+package-lock.json
+prisma/
+# Keep environment variables out of version control
+.env
+
+/app/generated/prisma
